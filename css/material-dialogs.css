@@ -1,0 +1,168 @@
+/* Material Design 4 Dialogs and Modals */
+
+.material-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.32);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.material-modal.open {
+  display: flex;
+}
+
+.material-modal__content {
+  background-color: var(--color-surface);
+  border-radius: var(--md-radius-4);
+  box-shadow: var(--md-shadow-5);
+  max-width: 560px;
+  width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalSlideIn 300ms ease-out;
+}
+
+@keyframes modalSlideIn {
+  from {
+    transform: scale(0.9) translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+.material-modal__header {
+  padding: var(--md-spacing-6);
+  border-bottom: 1px solid var(--color-outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.material-modal__title {
+  font-size: var(--md-font-size-headline-sm);
+  font-weight: 500;
+  margin: 0;
+}
+
+.material-modal__close-btn {
+  background: none;
+  border: none;
+  color: var(--color-on-surface-variant);
+  cursor: pointer;
+  font-size: 24px;
+  padding: 8px;
+  border-radius: var(--md-radius-full);
+  transition: all var(--md-transition-fast);
+}
+
+.material-modal__close-btn:hover {
+  background-color: rgba(99, 0, 238, 0.12);
+  color: var(--color-primary);
+}
+
+.material-modal__body {
+  padding: var(--md-spacing-6);
+  color: var(--color-on-surface-variant);
+}
+
+.material-modal__footer {
+  padding: var(--md-spacing-6);
+  border-top: 1px solid var(--color-outline-variant);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--md-spacing-3);
+}
+
+/* Alert Dialog */
+.material-alert-dialog {
+  max-width: 400px;
+}
+
+.material-alert-dialog__title {
+  font-size: var(--md-font-size-headline-sm);
+  font-weight: 500;
+  margin: 0 0 var(--md-spacing-3) 0;
+}
+
+.material-alert-dialog__message {
+  font-size: var(--md-font-size-body-md);
+  color: var(--color-on-surface-variant);
+  margin: var(--md-spacing-4) 0;
+}
+
+/* Confirmation Dialog */
+.material-confirm-dialog .material-modal__footer {
+  justify-content: space-between;
+}
+
+/* Menu Dialog */
+.material-menu-dialog {
+  max-width: 300px;
+}
+
+.material-menu-dialog .mdc-list-item {
+  cursor: pointer;
+}
+
+.material-menu-dialog .mdc-list-item:hover {
+  background-color: rgba(99, 0, 238, 0.12);
+}
+
+/* Bottom Sheet */
+.material-bottom-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--color-surface);
+  border-radius: var(--md-radius-4) var(--md-radius-4) 0 0;
+  box-shadow: var(--md-shadow-4);
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: bottomSheetSlideIn 300ms ease-out;
+  z-index: 1000;
+}
+
+@keyframes bottomSheetSlideIn {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.material-bottom-sheet__handle {
+  width: 40px;
+  height: 4px;
+  background-color: var(--color-outline);
+  border-radius: var(--md-radius-full);
+  margin: var(--md-spacing-4) auto;
+}
+
+.material-bottom-sheet__content {
+  padding: 0 var(--md-spacing-6) var(--md-spacing-6);
+}
+
+/* Fade background overlay */
+.material-modal.fade-bg {
+  animation: fadeIn 300ms ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    background-color: rgba(0, 0, 0, 0);
+  }
+  to {
+    background-color: rgba(0, 0, 0, 0.32);
+  }
+}

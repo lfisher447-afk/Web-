@@ -1,0 +1,272 @@
+/* Material Design 4 Typography */
+
+.mdc-typography {
+  font-family: var(--md-font-family);
+}
+
+/* Display Styles */
+.mdc-typography--display-lg,
+.display-lg {
+  font-size: var(--md-font-size-display-lg);
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+}
+
+.mdc-typography--display-md,
+.display-md {
+  font-size: var(--md-font-size-display-md);
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.mdc-typography--display-sm,
+.display-sm {
+  font-size: var(--md-font-size-display-sm);
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+/* Headline Styles */
+.mdc-typography--headline-lg,
+.headline-lg {
+  font-size: var(--md-font-size-headline-lg);
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.mdc-typography--headline-md,
+.headline-md {
+  font-size: var(--md-font-size-headline-md);
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.mdc-typography--headline-sm,
+.headline-sm {
+  font-size: var(--md-font-size-headline-sm);
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.mdc-typography--headline4 {
+  font-size: 28px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.mdc-typography--headline5 {
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.mdc-typography--headline6 {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.125px;
+}
+
+/* Title Styles */
+.mdc-typography--title-lg,
+.title-lg {
+  font-size: var(--md-font-size-title-lg);
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+.mdc-typography--title-md,
+.title-md {
+  font-size: var(--md-font-size-title-md);
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.15px;
+}
+
+.mdc-typography--title-sm,
+.title-sm {
+  font-size: var(--md-font-size-title-sm);
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+/* Body Styles */
+.mdc-typography--body-lg,
+.body-lg {
+  font-size: var(--md-font-size-body-lg);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.mdc-typography--body-md,
+.body-md,
+.mdc-typography--body1 {
+  font-size: var(--md-font-size-body-md);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.25px;
+}
+
+.mdc-typography--body-sm,
+.body-sm,
+.mdc-typography--body2 {
+  font-size: var(--md-font-size-body-sm);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+}
+
+/* Label Styles */
+.mdc-typography--label-lg,
+.label-lg {
+  font-size: var(--md-font-size-label-lg);
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+.mdc-typography--label-md,
+.label-md {
+  font-size: var(--md-font-size-label-md);
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.mdc-typography--label-sm,
+.label-sm,
+.mdc-typography--caption {
+  font-size: var(--md-font-size-label-sm);
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.8px;
+}
+
+/* HTML Element Overrides */
+h1 {
+  font-size: var(--md-font-size-headline-lg);
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: var(--md-font-size-headline-md);
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+h3 {
+  font-size: var(--md-font-size-headline-sm);
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+h4, h5, h6 {
+  font-size: var(--md-font-size-title-lg);
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+
+p {
+  font-size: var(--md-font-size-body-md);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.25px;
+}
+
+small, .small {
+  font-size: var(--md-font-size-body-sm);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color var(--md-transition-fast);
+}
+
+a:hover {
+  color: #7c3aed;
+  text-decoration: underline;
+}
+
+/* Text Utilities */
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-bold {
+  font-weight: 700;
+}
+
+.text-italic {
+  font-style: italic;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+.text-lowercase {
+  text-transform: lowercase;
+}
+
+.text-capitalize {
+  text-transform: capitalize;
+}
+
+.text-muted {
+  color: var(--color-on-surface-variant);
+}
+
+.text-success {
+  color: var(--md-success);
+}
+
+.text-warning {
+  color: var(--md-warning);
+}
+
+.text-error {
+  color: var(--color-error);
+}
+
+.text-info {
+  color: var(--md-info);
+}

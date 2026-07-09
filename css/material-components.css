@@ -1,0 +1,386 @@
+/* Material Design 4 Components */
+
+/* Card Component */
+.mdc-card {
+  background-color: var(--color-surface);
+  border-radius: var(--md-radius-3);
+  box-shadow: var(--md-shadow-1);
+  transition: box-shadow var(--md-transition-base), transform var(--md-transition-base);
+}
+
+.mdc-card:hover {
+  box-shadow: var(--md-shadow-2);
+  transform: translateY(-2px);
+}
+
+.mdc-card:active {
+  box-shadow: var(--md-shadow-1);
+}
+
+.mdc-card__content {
+  padding: var(--md-spacing-4);
+}
+
+.mdc-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--md-spacing-2);
+  padding: var(--md-spacing-2) var(--md-spacing-4);
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+/* List Component */
+.mdc-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mdc-list-item {
+  display: flex;
+  align-items: center;
+  padding: var(--md-spacing-3) var(--md-spacing-4);
+  cursor: pointer;
+  transition: background-color var(--md-transition-fast);
+  border-radius: var(--md-radius-1);
+  user-select: none;
+}
+
+.mdc-list-item:hover {
+  background-color: rgba(99, 0, 238, 0.08);
+}
+
+.mdc-list-item.mdc-list-item--activated {
+  color: var(--color-primary);
+}
+
+.mdc-list-item__graphic {
+  margin-right: var(--md-spacing-4);
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mdc-list-item__text {
+  flex-grow: 1;
+  font-size: var(--md-font-size-body-md);
+}
+
+.mdc-list-item__secondary-text {
+  font-size: var(--md-font-size-body-sm);
+  color: var(--color-on-surface-variant);
+}
+
+/* Divider */
+.mdc-list-divider {
+  height: 1px;
+  background-color: var(--color-outline-variant);
+  margin: var(--md-spacing-2) 0;
+}
+
+/* List Group */
+.mdc-list-group__subheader {
+  padding: var(--md-spacing-4) var(--md-spacing-4) var(--md-spacing-2) var(--md-spacing-4);
+  font-size: var(--md-font-size-label-lg);
+  font-weight: 500;
+  color: var(--color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Icon Button */
+.mdc-icon-button {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: var(--md-radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: background-color var(--md-transition-fast), color var(--md-transition-fast);
+  position: relative;
+}
+
+.mdc-icon-button:hover {
+  background-color: rgba(98, 0, 238, 0.12);
+}
+
+.mdc-icon-button:active {
+  background-color: rgba(98, 0, 238, 0.16);
+}
+
+.mdc-icon-button__ripple {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+/* Button Component */
+.mdc-button {
+  font-family: var(--md-font-family);
+  font-size: var(--md-font-size-label-lg);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: var(--md-radius-2);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--md-spacing-2);
+  transition: all var(--md-transition-fast);
+  outline: none;
+}
+
+/* Text Button */
+.mdc-button--text {
+  color: var(--color-primary);
+  background-color: transparent;
+}
+
+.mdc-button--text:hover {
+  background-color: rgba(98, 0, 238, 0.12);
+}
+
+/* Filled Button */
+.mdc-button--filled,
+.mdc-button {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.mdc-button--filled:hover,
+.mdc-button:hover {
+  background-color: #7c3aed;
+  box-shadow: var(--md-shadow-1);
+}
+
+/* Outlined Button */
+.mdc-button--outlined {
+  border: 1px solid var(--color-outline);
+  color: var(--color-primary);
+  background-color: transparent;
+}
+
+.mdc-button--outlined:hover {
+  background-color: rgba(98, 0, 238, 0.12);
+  border-color: var(--color-primary);
+}
+
+/* Elevated Button */
+.mdc-button--elevated {
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  box-shadow: var(--md-shadow-1);
+}
+
+.mdc-button--elevated:hover {
+  box-shadow: var(--md-shadow-2);
+  background-color: #f5f0ff;
+}
+
+body.dark-mode .mdc-button--elevated:hover {
+  background-color: rgba(187, 134, 252, 0.12);
+}
+
+/* Dialog Component */
+.mdc-dialog {
+  position: fixed;
+  display: none;
+  z-index: 100;
+}
+
+.mdc-dialog.mdc-dialog--open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.32);
+}
+
+.mdc-dialog__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+  max-height: 90vh;
+  transform: scale(0.8);
+  opacity: 0;
+  transition: transform var(--md-transition-base), opacity var(--md-transition-base);
+}
+
+.mdc-dialog.mdc-dialog--open .mdc-dialog__container {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.mdc-dialog__surface {
+  background-color: var(--color-surface);
+  border-radius: var(--md-radius-4);
+  box-shadow: var(--md-shadow-5);
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.mdc-dialog__header {
+  padding: var(--md-spacing-6) var(--md-spacing-6) 0;
+}
+
+.mdc-dialog__title {
+  font-size: var(--md-font-size-headline-sm);
+  font-weight: 500;
+  margin: 0 0 var(--md-spacing-4) 0;
+}
+
+.mdc-dialog__content {
+  padding: var(--md-spacing-4) var(--md-spacing-6);
+  color: var(--color-on-surface-variant);
+}
+
+.mdc-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--md-spacing-3);
+  padding: var(--md-spacing-6);
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+/* Menu Component */
+.mdc-menu-surface {
+  position: absolute;
+  background-color: var(--color-surface);
+  border-radius: var(--md-radius-2);
+  box-shadow: var(--md-shadow-2);
+  z-index: 1000;
+  min-width: 180px;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: none;
+  transform: scale(0.8);
+  opacity: 0;
+  transform-origin: top right;
+  transition: transform var(--md-transition-fast), opacity var(--md-transition-fast);
+}
+
+.mdc-menu-surface.mdc-menu-surface--open {
+  display: block;
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* Snackbar/Toast */
+.mdc-snackbar {
+  position: fixed;
+  bottom: var(--md-spacing-6);
+  left: var(--md-spacing-6);
+  background-color: #323232;
+  color: white;
+  padding: var(--md-spacing-4);
+  border-radius: var(--md-radius-2);
+  z-index: 10000;
+  display: none;
+  animation: slideIn 300ms ease-out;
+}
+
+.mdc-snackbar.mdc-snackbar--open {
+  display: block;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Tab Component */
+.mdc-tab-bar {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.mdc-tab {
+  flex: 1;
+  padding: var(--md-spacing-4);
+  text-align: center;
+  cursor: pointer;
+  color: var(--color-on-surface-variant);
+  border-bottom: 2px solid transparent;
+  transition: color var(--md-transition-fast), border-color var(--md-transition-fast);
+}
+
+.mdc-tab:hover {
+  color: var(--color-on-surface);
+}
+
+.mdc-tab.mdc-tab--active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+/* Chip Component */
+.mdc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--md-spacing-2);
+  padding: var(--md-spacing-2) var(--md-spacing-3);
+  border-radius: var(--md-radius-full);
+  background-color: var(--color-surface-variant);
+  color: var(--color-on-surface-variant);
+  font-size: var(--md-font-size-label-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--md-transition-fast);
+}
+
+.mdc-chip:hover {
+  background-color: rgba(99, 0, 238, 0.12);
+  color: var(--color-primary);
+}
+
+.mdc-chip.mdc-chip--selected {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+}
+
+/* Badge Component */
+.mdc-badge {
+  position: relative;
+  display: inline-block;
+}
+
+.mdc-badge__content {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: var(--color-error);
+  color: white;
+  border-radius: var(--md-radius-full);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  border: 2px solid var(--color-surface);
+}

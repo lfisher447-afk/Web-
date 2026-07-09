@@ -1,0 +1,121 @@
+/* Material Design 4 Buttons Extended */
+
+.button-group {
+  display: flex;
+  gap: var(--md-spacing-2);
+  flex-wrap: wrap;
+}
+
+.button-group--block {
+  width: 100%;
+}
+
+.button-group--block .mdc-button {
+  flex: 1;
+}
+
+/* Button Sizes */
+.mdc-button--small {
+  padding: 4px 8px;
+  font-size: var(--md-font-size-label-md);
+}
+
+.mdc-button--large {
+  padding: 12px 24px;
+  font-size: var(--md-font-size-label-lg);
+}
+
+/* Button States */
+.mdc-button:disabled,
+.mdc-button[disabled] {
+  opacity: 0.38;
+  cursor: not-allowed;
+  background-color: rgba(99, 0, 238, 0.38);
+}
+
+.mdc-button--text:disabled {
+  color: rgba(99, 0, 238, 0.38);
+}
+
+.mdc-button--outlined:disabled {
+  border-color: rgba(99, 0, 238, 0.38);
+  color: rgba(99, 0, 238, 0.38);
+}
+
+/* Loading State */
+.mdc-button.is-loading {
+  pointer-events: none;
+}
+
+.mdc-button.is-loading::after {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-left: 6px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Floating Action Button */
+.mdc-fab {
+  position: fixed;
+  bottom: var(--md-spacing-6);
+  right: var(--md-spacing-6);
+  width: 56px;
+  height: 56px;
+  border-radius: var(--md-radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--md-shadow-3);
+  transition: all var(--md-transition-base);
+  z-index: 100;
+}
+
+.mdc-fab:hover {
+  box-shadow: var(--md-shadow-4);
+  transform: scale(1.1);
+}
+
+.mdc-fab:active {
+  box-shadow: var(--md-shadow-2);
+  transform: scale(0.95);
+}
+
+.mdc-fab.mdc-fab--extended {
+  width: auto;
+  padding: 0 var(--md-spacing-6);
+  gap: var(--md-spacing-3);
+}
+
+/* Icon button variations */
+.mdc-icon-button--filled {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+}
+
+.mdc-icon-button--filled:hover {
+  background-color: rgba(99, 0, 238, 0.2);
+}
+
+.mdc-icon-button--tonal {
+  background-color: rgba(99, 0, 238, 0.12);
+  color: var(--color-primary);
+}
+
+.mdc-icon-button--tonal:hover {
+  background-color: rgba(99, 0, 238, 0.2);
+}
